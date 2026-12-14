@@ -1,71 +1,67 @@
-<h1 align="center">Hola :earth_americas: , soy Ignacio :wave: </h1>
-<h3 align="center">:computer: Desarrollador Web Fullstack :gear:</h3>
+<h1 align="center">Hola 👋, soy Ignacio Orellana</h1>
 
-<p> :man_student: Cuento con experiencias académicas desarrollando proyectos individuales y grupales como estudiante manejando el Stack PERN (PostgreSQL, Express, React JS y Node JS)</p>
-<p> :pushpin: Nivel actual de inglés B1 Intermedio (EF SET English Certificate)</p>
-<br>
+<h3 align="center">Frontend Developer | React · TypeScript</h3>
 
-<h3 align="left">Mis redes</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ignacio-o-484356246" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ignacio orellana" height="30" width="40" /></a>
+<p align="center">
+  Desarrollador frontend con más de 2 años de experiencia creando aplicaciones web con React y TypeScript.
+  <br/>
+  Experiencia en arquitecturas de micro frontends, componentes reutilizables, gestión de estado, optimización de consultas al backend y testing automatizado.
+  <br/>
+  También cuento con experiencia complementaria en desarrollo de APIs y consultas a bases de datos.
 </p>
-<br>
 
-<h3 align="left">Tecnologias</h3>
+<p align="center">
+  🌎 Buenos Aires, Argentina
+  <br/>
+  📚 Inglés B1 — EF SET English Certificate
+</p>
+
+---
+
+<h3 align="center">🛠️ Tecnologías y herramientas</h3>
+
+<h4>Frontend</h4>
 <p>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50"/> 
-  </a>
-  
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="50"/> 
-  </a> 
-  
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="50" />     
-  </a> 
-    
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50"/> 
-  </a> 
-  
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="50"/> 
-  </a> 
-  
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" /> 
-  </a>
-  
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50"/> 
-  </a> 
- 
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50"/> 
-  </a> 
- 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="50"/> 
-  </a> 
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,redux" />
 </p>
-<p>Node JS | Express JS | PostgreSQL | React JS | Redux | HTML | CSS | Git </p>
-<br>
 
-<h3>No dudes en contactarme</h3>
-:mailbox_with_mail: orellana.ignacio.j@gmail.com
+<h4>Estado, datos y formularios</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=react" />
+  <br/>
+  TanStack Query · React Hook Form · Zod · Axios · React Router
+</p>
 
-<!--
-**IgnacioOrellana/IgnacioOrellana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h4>Backend y bases de datos</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,cs,postgres,mongodb" />
+  <br/>
+  SQL · Desarrollo y modificación de APIs y endpoints
+</p>
 
-Here are some ideas to get you started:
+<h4>Testing y calidad</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=jest" />
+  <br/>
+  Jest · React Testing Library · SonarQube
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h4>Herramientas y metodologías</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,jira,storybook" />
+  <br/>
+  CI/CD · Scrum
+</p>
+
+---
+
+<h3 align="center">📫 Contacto</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ignacio-o-484356246" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:orellana.ignacio.j@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contacto-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
